@@ -42,11 +42,23 @@
       }
     }
   }, {threshold: [.18]});
+  // React может отрисовать кнопки уже после pageshow.
+  const changes = new MutationObserver(records => {
+    for (const record of records) {
+      for (const node of record.addedNodes) {
+        if (node.nodeType !== 1) continue;
+        if (node.matches(targets[site])) observer.observe(node);
+        node.querySelectorAll(targets[site]).forEach(el => observer.observe(el));
+      }
+    }
+  });
   function refresh() {
+    changes.disconnect();
     observer.disconnect();
     visible.forEach(clear);
     visible.clear();
     if (enabled.matches && !document.hidden) {
+      if (site === 'avto') changes.observe(document.body, {childList:true, subtree:true});
       document.querySelectorAll(targets[site]).forEach(el => observer.observe(el));
     }
   }
@@ -63,6 +75,7 @@
   document.addEventListener('visibilitychange', refresh);
   window.addEventListener('pageshow', refresh);
   window.addEventListener('pagehide', () => {
+    changes.disconnect();
     observer.disconnect();
     visible.forEach(clear);
     visible.clear();
