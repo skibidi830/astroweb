@@ -1,0 +1,48 @@
+@media (hover:none) and (prefers-reduced-motion:no-preference), (pointer:coarse) and (prefers-reduced-motion:no-preference) {
+  @keyframes mobile-tilt {
+    0%,100% {transform:perspective(1050px) rotateX(0) rotateY(0)}
+    30% {transform:perspective(1050px) rotateX(2deg) rotateY(-4deg)}
+    70% {transform:perspective(1050px) rotateX(-2deg) rotateY(4deg)}
+  }
+  @keyframes mobile-lift {
+    0%,100% {translate:0 0}
+    45% {translate:0 -4px}
+  }
+  #projects article.auto-hover,.product.auto-hover,#bloom.auto-hover,#live.auto-hover,.berry-ingredient.auto-hover {
+    animation:mobile-tilt 2.15s ease-in-out;
+  }
+  #projects article.auto-hover,.plans article.auto-hover {
+    border-color:#ffcf6aaa;box-shadow:0 0 38px #fbb9572b;
+  }
+  #steps li.auto-hover {transform:translateY(-5px);color:white}
+  #steps li.auto-hover h3 {color:#a7e6ff;text-shadow:0 0 18px #65bbff99}
+  summary.auto-hover {color:var(--gold)}
+  .btn.auto-hover,.button.auto-hover,.secondary.auto-hover,.cta.auto-hover,.primary.auto-hover,.social.auto-hover,.round.auto-hover,.quiz-button.auto-hover {
+    animation:mobile-lift 1.65s ease-in-out;
+  }
+  .gold.auto-hover {background:#ffe19b;box-shadow:0 5px 36px #ffba4336}
+  .vk-button.auto-hover {box-shadow:0 4px 28px #998aff59}
+  .actions .btn.auto-hover:not(.gold),.social .btn.auto-hover {border-color:var(--gold)}
+  #calc .btn.auto-hover,.svc-book.auto-hover,.btn.auto-hover[href="#calc"],.social a.auto-hover:not(.btn) {filter:brightness(.93);translate:0 -2px}
+  .svc-link.auto-hover {background:white;border-color:#9c83c3}
+  .button.auto-hover {background:#153ea9;box-shadow:0 6px 20px #153ea92b}
+  .secondary.auto-hover {border-color:var(--blue);background:#eff5ff}
+  .round.auto-hover {border-color:var(--gold);background:#12131666}
+  .cta.auto-hover {background:#ffcb72;color:var(--ink)}
+  .preview.auto-hover .art {transform:scale(1.09)}
+  .primary.auto-hover {background:#934e63;color:white}
+  .product.auto-hover {--x:56%;--y:35%}
+  .product.auto-hover svg {transform:translateZ(35px) translateY(-9px)}
+  #service article.auto-hover {color:var(--copy)}
+  #service article.auto-hover h3 {color:var(--accent);animation:service-hop .52s ease-out}
+  #reviews article.auto-hover .rating {color:#ff1685}
+  #reviews article.auto-hover .rating span {animation:star-hop .52s ease-in-out var(--delay,0ms)}
+  #scene.auto-hover {--mx:16px;--my:-14px}
+  #buy.auto-hover {transform:translateY(-4px);box-shadow:0 14px 28px #46001433}
+  .berry-ingredient.auto-hover .berry-glare {opacity:.8}
+  .berry-ingredient.auto-hover .berry-ingredient-icon {transform:translateZ(46px) translateY(-4px)}
+  .berry-pack.auto-hover .berry-pack-lid {transform:translateY(-12%) rotateX(77deg);opacity:.62;z-index:1}
+  .berry-pack.auto-hover .berry-pack-jars {transform:translateY(-2%) scale(1);opacity:1}
+  .berry-set-buy.auto-hover,.berry-delivery-button.auto-hover {background:var(--berry-ink);color:var(--berry-paper);border-color:var(--berry-ink)}
+  .berry-review.auto-hover .berry-stars>span {color:#ffdf00;text-shadow:0 1px 2px #e89200,0 0 10px #ffd00099;animation:berry-star-hop .42s ease-out var(--delay)}
+}
