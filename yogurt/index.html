@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>БЕРРИЛАБ — Крафтовые йогурты и смузи-боулы</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sections.css">
+<link rel="stylesheet" href="cart.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="berry" viewBox="0 0 42 44"><path fill="currentColor" d="M21 13Q9 13 8 2Q20 2 21 13M22 13Q22 2 36 1Q33 12 22 13"/><g fill="currentColor"><circle cx="12" cy="23" r="10"/><circle cx="30" cy="23" r="10"/><circle cx="21" cy="32" r="10"/></g></symbol>
+<symbol id="arrow" viewBox="0 0 48 32"><path d="M2 16H45M30 2L45 16 30 30" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+</defs></svg>
+<main>
+<section id="hero" aria-label="Вкусы йогуртов">
+<header><a class="brand" href="#hero"><svg><use href="#berry"/></svg>BERRYLAB</a>
+<nav><a href="#composition">Состав</a><a href="#process">Процесс</a><a href="#sets">Наборы</a><a href="#reviews">Отзывы</a><a href="#delivery">Доставка</a></nav>
+<button class="basket" onclick="openCart()" aria-label="Открыть корзину"><svg width="22" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7H20L22 22H2Z"/><path d="M8 10V6A4 4 0 0 1 16 6V10"/></svg><span>Корзина</span><b data-count>0</b></button>
+<button id="menu" aria-label="Меню" aria-expanded="false">☰</button></header>
+<div id="scene" aria-hidden="true"></div>
+<button class="dir prev" aria-label="Предыдущий вкус"><svg><use href="#arrow"/></svg></button>
+<button class="dir next" aria-label="Следующий вкус"><svg><use href="#arrow"/></svg></button>
+<div class="order"><h1 aria-live="polite">Клубника и Мята</h1><button id="buy">Добавить в заказ — 290 ₽ <span>+</span></button></div>
+<div class="pages"><strong>01</strong><div class="tracks"></div>04</div>
+<a class="down" href="#composition">Листайте вниз <svg><use href="#arrow"/></svg></a>
+</section>
+<div id="sections"></div>
+</main>
+<footer><a class="brand" href="#hero"><svg><use href="#berry"/></svg>BERRYLAB</a><button onclick="openPolicy()">Политика конфиденциальности</button><a href="https://telegram.org/apps" target="_blank" rel="noopener">Telegram ↗</a><a href="https://download.max.ru/" target="_blank" rel="noopener">MAX ↗</a><a href="https://vk.com/" target="_blank" rel="noopener">ВКонтакте ↗</a><small>© 2026 BERRYLAB • Крафтовые йогурты • Все права защищены</small></footer>
+<script src="cart.js"></script><script src="main.js"></script><script src="sections.js"></script>
+</body></html>
+

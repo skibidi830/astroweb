@@ -1,0 +1,295 @@
+.berry-dialog {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  width: min(94vw, 41rem);
+  max-width: none;
+  max-height: min(92dvh, 58rem);
+  padding: 0;
+  margin: auto;
+  border: 0;
+  border-radius: 1.6rem;
+  background: #fff7ec;
+  color: #281620;
+  box-shadow: 0 2rem 6rem #22091e50;
+  text-align: left;
+}
+
+.berry-dialog::backdrop {
+  background: #260a20a1;
+  backdrop-filter: blur(7px);
+}
+
+.berry-dialog[open] {
+  animation: berry-modal-enter 340ms cubic-bezier(.22, 1, .36, 1) both;
+}
+
+.berry-drawer {
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: min(100%, 34rem);
+  height: 100dvh;
+  max-height: none;
+  border-radius: 1.6rem 0 0 1.6rem;
+}
+
+.berry-drawer[open] {
+  animation-name: berry-drawer-enter;
+}
+
+body:has(.berry-dialog[open]) {
+  overflow: hidden;
+}
+
+.berry-dialog-inner {
+  padding: clamp(1.25rem, 5vw, 2.4rem);
+}
+
+.berry-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.3rem;
+}
+
+.berry-dialog h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 6vw, 2.65rem);
+  font-weight: 750;
+  letter-spacing: -.055em;
+  line-height: 1.02;
+  text-transform: none;
+  color: inherit;
+}
+
+.berry-dialog h3 {
+  margin: 1.2rem 0 .45rem;
+  font-size: 1.12rem;
+  line-height: 1.2;
+  color: inherit;
+}
+
+.berry-dialog-kicker {
+  margin: 0 0 .65rem;
+  color: #8d123e;
+  font-size: .66rem;
+  font-weight: 750;
+  letter-spacing: .16em;
+}
+
+.berry-dialog :where(button, input, a) {
+  font: inherit;
+}
+
+.berry-dialog :where(button, a, input):focus-visible {
+  outline: 2px solid #9a1444;
+  outline-offset: 3px;
+}
+
+.berry-close,
+.berry-quantity button {
+  display: grid;
+  place-items: center;
+  appearance: none;
+  flex: none;
+  padding: 0;
+  border: 1px solid #8a113440;
+  border-radius: 50%;
+  color: #47152b;
+  background: transparent;
+  cursor: pointer;
+}
+
+.berry-close {
+  width: 2.75rem;
+  height: 2.75rem;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.berry-close:hover,
+.berry-quantity button:hover {
+  background: #f2dfdf;
+}
+
+.berry-cart-message {
+  margin: 0;
+  line-height: 1.45;
+}
+
+.berry-cart-list:empty {
+  display: none;
+}
+
+.berry-cart-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid #8a113427;
+}
+
+.berry-cart-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto max-content;
+  align-items: center;
+  gap: .75rem;
+  padding: .8rem 0;
+  border-bottom: 1px solid #8a113427;
+  font-size: .92rem;
+}
+
+.berry-cart-product strong {
+  display: block;
+  line-height: 1.2;
+}
+
+.berry-cart-product small {
+  color: #68505d;
+}
+
+.berry-quantity {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.berry-quantity button {
+  width: 2.1rem;
+  height: 2.1rem;
+}
+
+.berry-cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: .9rem;
+}
+
+.berry-cart-total strong {
+  font-size: 1.5rem;
+  letter-spacing: -.04em;
+}
+
+.berry-demo-note {
+  margin: 0 0 1rem;
+  color: #68505d;
+  font-size: .82rem;
+  line-height: 1.45;
+}
+
+.berry-checkout label {
+  display: block;
+  font-size: .82rem;
+  font-weight: 650;
+}
+
+.berry-checkout input:not([type="checkbox"]) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.8rem;
+  margin: .35rem 0 .85rem;
+  padding: .6rem .8rem;
+  border: 1px solid #8a113440;
+  border-radius: .65rem;
+  background: #fffcf8;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.berry-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+}
+
+.berry-consent {
+  margin: .9rem 0 1rem;
+}
+
+.berry-consent label {
+  display: flex;
+  gap: .6rem;
+  align-items: flex-start;
+  line-height: 1.45;
+}
+
+.berry-consent input {
+  flex: none;
+  margin: .07rem 0 0;
+  width: 1.12rem;
+  height: 1.12rem;
+  accent-color: #9a1444;
+}
+
+.berry-consent-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .85rem;
+  margin: .5rem 0 0 1.72rem;
+  font-size: .8rem;
+}
+
+.berry-consent-links a {
+  color: #931640;
+  text-decoration: underline;
+  text-underline-offset: .17em;
+}
+
+.berry-checkout-submit {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3.25rem;
+  width: 100%;
+  padding: .7rem 1.1rem;
+  border: 0;
+  border-radius: 100vw;
+  background: #9e1645;
+  color: #fff9f1;
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.berry-checkout-submit:enabled:hover {
+  background: #761034;
+}
+
+.berry-checkout-submit:disabled {
+  opacity: .48;
+  cursor: not-allowed;
+}
+
+.berry-legal article > p {
+  margin: .5rem 0 1rem;
+  color: #594350;
+  line-height: 1.55;
+}
+
+@keyframes berry-modal-enter {
+  from { opacity: 0; transform: translateY(12px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes berry-drawer-enter {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@media (max-width: 35rem) {
+  .berry-drawer { border-radius: 0; }
+}
+
+@media (max-width: 23rem) {
+  .berry-field-grid { grid-template-columns: 1fr; gap: 0; }
+  .berry-cart-row { gap: .4rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .berry-dialog[open] { animation: none; }
+}

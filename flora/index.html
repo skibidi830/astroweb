@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LUMIÈRE FLORA — авторская флористика в Липецке</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="cart.css">
+<script defer src="bouquets.js"></script><script defer src="cart.js"></script><script defer src="app.js"></script>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l1 14H3L4 8ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="arrow" viewBox="0 0 30 24"><path d="M2 12H28M20 4l8 8-8 8"/></symbol>
+<symbol id="truck" viewBox="0 0 32 28"><path d="M4 20H2V6h17v14H9m10 0h3m5 0h3v-6l-5-5h-6m1 6h10M1 10h8m-9 4h6"/><circle cx="7" cy="21" r="2.7"/><circle cx="24.5" cy="21" r="2.7"/></symbol>
+<symbol id="leaf" viewBox="0 0 26 26"><path d="M3 24Q8 15 18 9M6 20Q1 8 23 3q-1 20-17 17Z"/></symbol>
+<symbol id="clock" viewBox="0 0 26 26"><circle cx="13" cy="13" r="10.5"/><path d="M13 6v7l5 3"/></symbol>
+<symbol id="logo" viewBox="0 0 52 60"><path d="M26 52Q6 21 26 2Q46 21 26 52ZM26 52Q-1 37 7 11Q28 19 26 52ZM26 52Q53 37 45 11Q24 19 26 52ZM26 52Q2 49 1 27Q17 28 26 52Q35 28 51 27Q50 49 26 52V59"/></symbol>
+</defs></svg>
+<header><div class="bar wrap">
+<a href="#home" class="brand"><svg><use href="#logo"/></svg><span>LUMIÈRE<small>FLORA</small></span></a>
+<nav><a href="#catalog">Каталог</a><a href="#builder">Конструктор</a><a href="#service">Доставка</a><a href="#reviews">Отзывы</a></nav>
+<div class="contacts"><div><a href="tel:+74742904877">+7 (4742) 90-48-77</a><a href="tel:+79205054877">+7 (920) 505-48-77</a></div>
+<a class="social" aria-label="Telegram" href="https://t.me/+79205054877" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M2 11 21 3q2-1 1.5 2l-3 15q-.3 2-2 .9l-6-4.5q-1-1 0-2l6-6q.7-1-.5-.3L8 14q-1 .6-2 .2l-4-1.3q-2-.9 0-1.9"/></svg></a>
+<a class="social" aria-label="Найти LUMIÈRE FLORA во ВКонтакте" href="https://vk.com/search?c%5Bq%5D=Lumiere%20Flora%20Липецк&amp;c%5Bsection%5D=communities" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M1 5h4q.6 8 5 9V5h4v5q3-.5 5-5h4q-1 5-5 7 4 2 6 7h-5q-2-4-5-5v5Q2 19 1 5"/></svg></a></div>
+<button class="basket" aria-label="Открыть корзину" onclick="openCart()"><svg><use href="#bag"/></svg><span id="cartCount">0</span></button>
+<button id="menu" aria-label="Меню" aria-expanded="false">☰</button>
+</div></header>
+<main id="home">
+<section class="hero wrap">
+<div class="story" aria-live="polite"><div class="label">Авторская коллекция</div><h1></h1><p id="verse"></p>
+<div class="fact"><svg><use href="#leaf"/></svg>Происхождение <b id="origin"></b></div>
+<div class="fact"><svg><use href="#clock"/></svg>Стойкость <b id="life"></b></div></div>
+<div class="stage"><div id="bloom"></div></div>
+<aside><div class="label">Другие сорта</div><div id="previews"></div>
+<div class="delivery"><svg><use href="#truck"/></svg>Бережная доставка<br>по Липецку за 60 минут</div>
+<button class="primary" id="order"></button></aside>
+<div class="controls"><a href="#catalog"><i></i>Листайте вниз</a><div class="pager"><button aria-label="Назад"><svg><use href="#arrow"/></svg></button><div id="dots"></div><button aria-label="Вперёд"><svg><use href="#arrow"/></svg></button></div><div class="counter"><span>01</span><em></em>04</div></div>
+</section>
+<section class="wrap block" id="catalog"><div class="label">Каталог</div><h2>Авторские букеты</h2><div class="grid" id="products"></div></section>
+<section class="wrap block" id="builder"><div class="label">Конструктор</div><h2>Соберите свой букет</h2>
+<div class="build glass"><div><div id="options"></div><label><input type="checkbox" id="card"> Добавить фирменную открытку с вашим текстом (+250 ₽)</label>
+<textarea hidden maxlength="300" id="note" placeholder="Текст открытки" aria-label="Текст открытки"></textarea></div>
+<div class="result"><div id="live"></div><h3 id="total" aria-live="polite"></h3><button class="primary" id="custom">Добавить мой букет в корзину</button></div></div></section>
+<section class="wrap block" id="service"><div class="label">Доставка и уход</div><h2>Сервис премиум-уровня</h2><div class="grid">
+<article><h3>Фото до отправки</h3>Покажем готовый букет, пока он ещё в студии.</article><article><h3>Забота о цветах</h3>Аквабокс и подкормка в комплекте с каждым букетом.</article><article><h3>Доставка за 60 минут</h3>Бережно доставим цветы по Липецку после согласования заказа.</article></div></section>
+<section class="wrap block" id="reviews"><div class="label">Липецк · примеры отзывов</div><h2>Слова клиентов</h2><div class="grid">
+<article><div class="rating" role="img" aria-label="5 из 5 звёзд"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>«Заказывала маме на юбилей. На фото сразу узнала её любимые розы, а через час она уже звонила мне с букетом в руках».<h3>Анна</h3></article>
+<article><div class="rating" role="img" aria-label="5 из 5 звёзд"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>«Подобрали оттенок георгинов точно под цвет платья. Даже лента подошла к туфлям».<h3>Мария</h3></article>
+<article><div class="rating" role="img" aria-label="5 из 5 звёзд"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>«Попросил оставить цветы без бумаги. Флорист собрала лёгкий букет на ленте, он сразу встал в нашу узкую вазу».<h3>Илья</h3></article></div></section>
+</main><footer><div class="wrap"><div class="bar"></div><div class="legal">© 2026 LUMIÈRE FLORA • Студия авторской флористики • г. Липецк <button onclick="openPolicy()">Политика конфиденциальности</button></div></div></footer>
+</body></html>
+

@@ -1,0 +1,116 @@
+<section class="section wrap svc-section" id="services" aria-labelledby="services-title">
+  <div class="svc-heading">
+    <div>
+      <p class="svc-eyebrow">Услуги и цены</p>
+      <h2 id="services-title">Какая уборка нужна?</h2>
+    </div>
+    <p>Освежим квартиру перед выходными, наведём порядок после ремонта или вернём дивану свежесть.</p>
+  </div>
+
+  <div class="svc-grid">
+    <article class="svc-card svc-card--mint">
+      <span class="svc-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8M5.5 10v10h13V10M10 20v-6h4v6"/><path d="M17 3v4m-2-2h4"/></svg>
+      </span>
+      <h3>Поддерживающая</h3>
+      <p class="svc-price"><strong>от 2 490 ₽</strong> <span>· 65 ₽/м²</span></p>
+      <ul class="svc-checklist">
+        <li>Вымыть полы и протереть пыль</li>
+        <li>Очистить кухонные поверхности</li>
+        <li>Вымыть сантехнику и зеркала</li>
+      </ul>
+      <a class="svc-link" href="#calc" data-svc-select="regular">Выбрать услугу <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="svc-card svc-card--lavender">
+      <span class="svc-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 3a8 8 0 0 0 8 8 8 8 0 0 0-8 8 8 8 0 0 0-8-8 8 8 0 0 0 8-8Zm7 14v4m-2-2h4M20 3v4m-2-2h4"/></svg>
+      </span>
+      <h3>Генеральная</h3>
+      <p class="svc-price"><strong>от 4 490 ₽</strong> <span>· 110 ₽/м²</span></p>
+      <ul class="svc-checklist">
+        <li>Протереть двери, плинтусы и мебель снаружи</li>
+        <li>Убрать жир с плиты и кухонного фартука</li>
+        <li>Отмыть плитку и сантехнику от налёта</li>
+      </ul>
+      <a class="svc-link" href="#calc" data-svc-select="deep">Выбрать услугу <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="svc-card svc-card--white">
+      <span class="svc-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m13 4 7 3-2 4-7-3 2-4Zm3 6-2 4h-3l-2 5a2 2 0 0 1-3-1l3-6h3l1-3M4 5v4M2 7h4m12 11v4m-2-2h4"/></svg>
+      </span>
+      <h3>После ремонта</h3>
+      <p class="svc-price"><strong>от 6 490 ₽</strong> <span>· 155 ₽/м²</span></p>
+      <ul class="svc-checklist">
+        <li>Собрать мелкую строительную пыль</li>
+        <li>Удалить следы затирки, скотча и краски</li>
+        <li>Вымыть полы, двери и подоконники</li>
+      </ul>
+      <a class="svc-link" href="#calc" data-svc-select="renovation">Выбрать услугу <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="svc-card svc-card--pink">
+      <span class="svc-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M5 18v2m14-2v2"/><path d="M6 14h12v-2a2 2 0 1 1 4 0v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 1 1 4 0v2Z"/></svg>
+      </span>
+      <h3>Химчистка мебели</h3>
+      <p class="svc-price"><strong>от 1 990 ₽</strong> <span>· за предмет</span></p>
+      <ul class="svc-checklist">
+        <li>Подобрать средство по типу ткани</li>
+        <li>Обработать пятна и загрязнения</li>
+        <li>Промыть обивку экстрактором</li>
+      </ul>
+      <button class="svc-link" type="button" data-svc-upholstery>Выбрать услугу <span aria-hidden="true">↗</span></button>
+    </article>
+  </div>
+</section>
+
+<section class="section wrap svc-section" id="calc" aria-labelledby="calc-title">
+  <div class="svc-heading">
+    <div>
+      <p class="svc-eyebrow">Калькулятор</p>
+      <h2 id="calc-title">Рассчитайте стоимость</h2>
+    </div>
+    <p>Укажите площадь и добавьте нужные работы. Сумма обновится сразу.</p>
+  </div>
+
+  <div class="svc-calculator">
+    <div class="svc-controls">
+      <div class="svc-field">
+        <label for="svc-type">Тип уборки</label>
+        <select id="svc-type">
+          <option value="regular" data-rate="65" data-minimum="2490">Поддерживающая</option>
+          <option value="deep" data-rate="110" data-minimum="4490" selected>Генеральная</option>
+          <option value="renovation" data-rate="155" data-minimum="6490">После ремонта</option>
+        </select>
+      </div>
+      <div class="svc-field">
+        <div class="svc-area-heading">
+          <label for="svc-area">Площадь квартиры</label>
+          <output id="svc-area-value" for="svc-area">50 м²</output>
+        </div>
+        <input id="svc-area" type="range" min="20" max="150" value="50" step="1" aria-valuetext="50 м²">
+        <div class="svc-range-boundaries" aria-hidden="true"><span>20 м²</span><span>150 м²</span></div>
+      </div>
+      <fieldset class="svc-options">
+        <legend>Дополнительные работы</legend>
+        <div class="svc-options-grid">
+          <label><input type="checkbox" value="1200" data-svc-extra="мытьё окон"><span>Мытьё окон <small>+1 200 ₽</small></span></label>
+          <label><input type="checkbox" value="600" data-svc-extra="мытьё духовки"><span>Духовка <small>+600 ₽</small></span></label>
+          <label><input type="checkbox" value="500" data-svc-extra="мытьё холодильника"><span>Холодильник <small>+500 ₽</small></span></label>
+          <label><input type="checkbox" value="900" data-svc-extra="мытьё балкона"><span>Балкон <small>+900 ₽</small></span></label>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="svc-estimate">
+      <div class="svc-estimate-top">
+        <span class="svc-estimate-label">Предварительная стоимость</span>
+        <output id="svc-total" aria-live="polite" aria-atomic="true">5 500 ₽</output>
+        <p id="svc-estimate-summary">Генеральная · 50 м²</p>
+      </div>
+      <div>
+        <button class="btn svc-book" type="button" data-svc-book>Зафиксировать эту цену <span aria-hidden="true">↗</span></button>
+        <p class="svc-estimate-note">Согласуем объём и стоимость до выезда. Оплата после приёмки.</p>
+      </div>
+    </div>
+  </div>
+</section>

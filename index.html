@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASTROWEB • Разработка продающих сайтов под ключ</title>
+<meta name="description" content="Разработка сайтов для бизнеса по всей России. Живые примеры работ, тарифы от 4 000 ₽, калькуляторы и интерактивная 3D-графика.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ffcb61' d='M20 0Q22 18 40 20Q22 22 20 40Q18 22 0 20Q18 18 20 0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"}}</script>
+<script defer src="script.js"></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="mark" viewBox="0 0 54 46"><path fill="currentColor" stroke="none" d="M27 1Q29 20 45 21.5Q29 23 27 44Q25 23 9 21.5Q25 20 27 1"/><path stroke-width="2" d="M36 12C63 1 50 18 30 29S-13 43 17 20"/><circle fill="currentColor" cx="44" cy="5" r="1.6"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol id="vk" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M1 5h4c.3 5.2 2.4 7.6 4.5 8.2V5h3.8v4.7c2.1-.2 4.2-2.4 5-4.7h4c-.6 2.9-3 5.5-4.9 6.5 2 .8 4.7 3.2 5.6 7h-4.3c-.9-2.5-2.9-4.5-5.4-4.8v4.8C5.7 19 1.4 13.8 1 5Z"/></symbol>
+<symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.9 4.7 18.7 20c-.3 1.4-1.3 1.4-2.3.8l-6-4.5c-1-.7-.5-1.3.1-1.9l7-6.5c.6-.6.1-.9-.6-.4L8 13.2c-.7.4-1.2.5-2.1.2L2 12.2c-1.5-.5-1.2-1.4.3-2L20 3.4c1.2-.5 2.2-.3 1.9 1.3Z"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 12h.2m3.8 0h.2m3.8 0h.2M8 17h.2m3.8 0h.2m3.8 0h.2"/></symbol>
+</svg>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header><canvas class="strip"></canvas><div class="wrap bar">
+<a class="logo" href="#home"><svg><use href="#mark"/></svg>ASTROWEB</a>
+<nav><a href="#works">Примеры работ</a><a href="#prices">Тарифы</a><a href="#steps">Этапы</a><a href="#faq">FAQ</a><a href="#contact">Контакты</a></nav>
+<a class="btn gold" href="https://t.me/SkibidifimoZ3" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Обсудить сайт</a>
+<button id="menu" aria-label="Меню" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 8h20M2 16h20"/></svg></button>
+</div></header>
+<main>
+<section id="home">
+<div id="space" aria-hidden="true"></div>
+<div class="wrap hero">
+<div class="offer">
+<div class="eyebrow"><i></i>Разработка сайтов под ключ</div>
+<h1>Запускаю<br>прибыльные сайты<br><em>за 3–4 дня</em></h1>
+<div class="actions"><a class="btn gold" href="#works">Смотреть примеры <svg><use href="#arrow"/></svg></a><a class="btn" href="#prices"><svg><use href="#calc"/></svg>Узнать стоимость</a></div>
+</div>
+<div class="bottom">
+<a href="#works" class="scroll"><svg viewBox="0 0 24 32"><rect x="3" y="1" width="18" height="29" rx="9"/><path d="M12 8v5"/></svg>Листайте вниз</a>
+<div class="controls"><span>Вращайте галактику</span>
+<button id="reset" title="Вернуть исходный вид" aria-label="Вернуть исходный вид"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button>
+<button id="minus" aria-label="Отдалить">−</button><button id="plus" aria-label="Приблизить">+</button></div>
+</div>
+</div>
+</section>
+<div class="deep">
+<div class="planet saturn"></div><div class="planet blue"></div>
+<section class="wrap block" id="works">
+<h2>Примеры работ</h2>
+<div class="filters"><button aria-pressed="true">Все проекты (5)</button><button aria-pressed="false">Стандарт (8 000 ₽)</button><button aria-pressed="false">Бизнес (16 000 ₽)</button></div>
+<div class="grid" id="projects"></div>
+</section>
+<section class="wrap block" id="prices">
+<h2>Тарифы и цены</h2>
+<div class="grid plans">
+<article><h3>Эконом</h3><b>4 000 ₽</b> · 1–2 дня<ul><li>Сайт-визитка на 3–4 блока</li><li>Адаптация под телефон</li><li>Кнопки связи</li></ul><p>Базовый формат без индивидуального дизайна, 3D и калькуляторов.</p><a class="btn" href="#contact">Выбрать тариф</a></article>
+<article class="hit"><small>Хит продаж</small><h3>Стандарт</h3><b>8 000 ₽</b> · 3–4 дня<ul><li>Индивидуальный дизайн</li><li>Калькулятор или квиз</li><li>Блок «До / После» и FAQ</li><li>Политика и согласие по 152-ФЗ</li><li>Помощь с запуском</li></ul><a class="btn gold" href="#contact">Выбрать тариф</a></article>
+<article><h3>Бизнес</h3><b>16 000 ₽</b> · 5–7 дней<ul><li>Премиум-дизайн с 3D-анимациями</li><li>Конструктор или шоукейс</li><li>Базовое SEO</li><li>Подключение домена и аналитики</li></ul><a class="btn" href="#contact">Выбрать тариф</a></article>
+</div>
+<h3 class="options">Дополнительные опции</h3>
+<div class="extras"><div>Калькулятор или квиз <strong>+2 000 ₽</strong></div><div>3D-анимация <strong>+3 500 ₽</strong></div><div>Подключение домена и Метрики <strong>+1 500 ₽</strong></div><div>Наполнение контентом <strong>+1 500 ₽</strong></div></div>
+</section>
+<section class="wrap block" id="steps"><h2>Этапы работы</h2>
+<ol><li><h3>Обсуждение</h3>Разбираем ваш продукт и задачи. Согласуем функции, стоимость и сроки.</li><li><h3>Дизайн</h3>Собираю структуру и показываю первый экран. Вместе уточняем детали.</li><li><h3>Разработка</h3>Верстаю страницы, добавляю интерактив и проверяю сайт на разных экранах.</li><li><h3>Запуск</h3>Вношу согласованные правки, помогаю с публикацией и передаю файлы.</li></ol></section>
+<section class="wrap block split" id="faq"><h2>Частые вопросы</h2><div>
+<details><summary>Что нужно для начала работы?</summary><p>Расскажите о бизнесе, клиентах и цели сайта. Пришлите логотип, фотографии и примеры сайтов, которые вам нравятся, если они есть.</p></details>
+<details><summary>Какой тариф выбрать?</summary><p>Для короткой визитки подойдёт «Эконом». Если нужно рассчитать цену услуги или провести опрос, выбирайте «Стандарт». Для 3D-витрины и конструктора товаров подойдёт «Бизнес».</p></details>
+<details><summary>Когда сайт будет готов?</summary><p>После согласования задачи и получения материалов визитка занимает 1–2 дня, «Стандарт» — 3–4 дня, «Бизнес» — 5–7 дней. Срок для дополнительных функций согласуем заранее.</p></details>
+<details><summary>Можно ли посмотреть сайт до запуска?</summary><p>Да, пришлю ссылку на предварительную версию. Вы сможете открыть её на компьютере и телефоне и проверить все сценарии.</p></details>
+<details><summary>Как оплачиваются домен и хостинг?</summary><p>Стоимость услуг провайдера зависит от выбранного домена и площадки. Обсудим расходы до запуска. Подключение домена входит в тариф «Бизнес».</p></details>
+</div></section>
+<section class="wrap block split" id="contact"><div><h2>Обсудим<br><em>ваш сайт?</em></h2><a class="direct" href="https://t.me/SkibidifimoZ3"><svg><use href="#tg"/></svg>@SkibidifimoZ3</a><a class="direct" href="https://vk.com/skibidifimoz" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#vk"/></svg>@skibidifimoz</a></div>
+<form><label>Ваше имя<input id="person" required maxlength="70" autocomplete="given-name" placeholder="Как к вам обращаться?"></label>
+<label>О проекте<textarea id="brief" required maxlength="1000" placeholder="Какие задачи должен решать сайт?"></textarea></label>
+<div class="check"><input type="checkbox" required id="agree"><div><label for="agree">Даю согласие на обработку персональных данных для ответа на заявку.</label> <button type="button" class="link" data-open="consent">Текст согласия</button> · <button type="button" class="link" data-open="policy">Политика конфиденциальности</button></div></div>
+<div class="contact-actions"><button class="btn gold"><svg><use href="#tg"/></svg>Подготовить заявку</button><a class="btn vk-button" href="https://vk.com/skibidifimoz" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#vk"/></svg>Написать в VK</a></div><p>Проверьте черновик и отправьте его в Telegram или VK самостоятельно.</p>
+</form></section>
+</div>
+</main>
+<footer><canvas class="strip"></canvas><div class="wrap"><div class="bar"><div class="social"><a class="btn" href="https://t.me/SkibidifimoZ3">Telegram</a><a class="btn" href="https://vk.com/skibidifimoz" target="_blank" rel="noopener noreferrer">ВКонтакте</a></div></div><div class="fine">© 2026 ASTROWEB • Создание сайтов под ключ • Работаем по всей РФ<button class="link" data-open="policy">Политика конфиденциальности</button></div></div></footer>
+<dialog id="preview"><div class="toolbar"><strong></strong><div><button aria-pressed="true">ПК 100%</button><button aria-pressed="false">Телефон 390px</button></div><a class="btn gold" href="#contact">Заказать такой же</a><button class="close" aria-label="Закрыть">×</button></div><div class="display"><iframe title="Предпросмотр проекта"></iframe></div></dialog>
+<dialog id="draft"><button class="close" aria-label="Закрыть">×</button><h3>Черновик заявки</h3><textarea aria-label="Сообщение"></textarea><p>Скопируйте текст и вставьте его в чат в Telegram или VK.</p><button class="btn" id="copy">Скопировать</button> <a class="btn gold" href="https://t.me/SkibidifimoZ3" target="_blank" rel="noopener">Открыть Telegram</a> <a class="btn vk-button" href="https://vk.com/skibidifimoz" target="_blank" rel="noopener noreferrer">Открыть VK</a></dialog>
+<dialog id="policy"><button class="close" aria-label="Закрыть">×</button><h3>Политика конфиденциальности</h3><p>Форма ASTROWEB готовит черновик в браузере. Имя и описание проекта остаются на устройстве до тех пор, пока вы сами не передадите их. Сайт не сохраняет поля формы в базе данных или локальном хранилище. Кнопка копирования помещает текст в буфер обмена.</p><p>При открытии сайта хостинг и CDN jsDelivr могут получать технические данные запроса, включая IP-адрес и сведения о браузере. Встроенные примеры и внешние сервисы могут загружать собственные ресурсы.</p><p>Если вы отправите сообщение в Telegram или VK, ASTROWEB увидит текст и доступные данные профиля. Они нужны для ответа и обсуждения проекта. Переписка ведётся по правилам выбранного сервиса. Не указывайте лишние личные сведения.</p><p>Чтобы уточнить, исправить или удалить данные либо отозвать согласие, напишите в <a class="link" href="https://t.me/SkibidifimoZ3">@SkibidifimoZ3</a>.</p></dialog>
+<dialog id="consent"><button class="close" aria-label="Закрыть">×</button><h3>Согласие на обработку персональных данных</h3><p>В соответствии с 152-ФЗ я добровольно разрешаю ASTROWEB (@SkibidifimoZ3) получить, записать, хранить и использовать указанные в моём сообщении имя, контакт в Telegram или VK и описание проекта для ответа на обращение и обсуждения заказа.</p><p>Согласие действует до завершения обсуждения или отзыва. Для отзыва достаточно написать в <a class="link" href="https://t.me/SkibidifimoZ3">@SkibidifimoZ3</a>. После достижения цели или отзыва данные подлежат удалению, если закон не требует их дальнейшего хранения.</p></dialog>
+</body></html>
+
