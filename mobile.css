@@ -46,3 +46,18 @@
   .berry-set-buy.auto-hover,.berry-delivery-button.auto-hover {background:var(--berry-ink);color:var(--berry-paper);border-color:var(--berry-ink)}
   .berry-review.auto-hover .berry-stars>span {color:#ffdf00;text-shadow:0 1px 2px #e89200,0 0 10px #ffd00099;animation:berry-star-hop .42s ease-out var(--delay)}
 }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+  @keyframes button-float {
+    0%,32%,100% {translate:0 0}
+    15% {translate:0 -4px}
+  }
+  :is(.actions .btn,.contact-actions .btn,.social .btn,.btn[href="#calc"],.svc-book,#calc .btn,.button:not(.skip),.secondary,.cta,.round,.quiz-button,.primary,a.social,#buy,.berry-set-buy,.berry-delivery-button):not(:disabled,[aria-disabled="true"]) {
+    animation-name:button-float;animation-duration:5.45s;animation-timing-function:ease-in-out;animation-iteration-count:infinite;
+  }
+  :is(.actions,.contact-actions,.social) .btn + .btn,.button.secondary,.round + .round {
+    animation-delay:.35s;
+  }
+  :is(button,a):is(:hover,:focus-visible,:active) {
+    animation-play-state:paused;
+  }
+}
