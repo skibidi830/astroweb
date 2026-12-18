@@ -17,12 +17,14 @@ document.addEventListener('keydown',e => {
   if(e.key==='Escape' && header.classList.contains('open')) menu.click();
 });
 
+const plans = ['', 'Эконом · 4 000 ₽', 'Стандарт · 8 000 ₽', 'Бизнес · 16 000 ₽'];
 const works = [
-  ['cleaning','ЧистоДом','Клининг'],
-  ['avto','АвтоПрофи','Автосервис'],
-  ['potolki','ЛюменПотолок','Натяжные потолки'],
-  ['yogurt','BERRYLAB','Крафтовые йогурты · 3D'],
-  ['flora','LUMIÈRE FLORA','Цветочный бутик · 3D']
+  ['cleaning','ЧистоДом','Клининг',2],
+  ['avto','АвтоПрофи','Автосервис',2],
+  ['potolki','ЛюменПотолок','Натяжные потолки',2],
+  ['yogurt','BERRYLAB','Крафтовые йогурты · 3D',3],
+  ['flora','LUMIÈRE FLORA','Цветочный бутик · 3D',3],
+  ['econom','РемБыт','Ремонт бытовой техники',1]
 ];
 const modal = $('#preview');
 const frame = $('iframe');
@@ -36,11 +38,12 @@ function setDevice(phone){
 devices.forEach((b,i)=>b.onclick=()=>setDevice(Boolean(i)));
 window.addEventListener('resize',()=>{if(modal.open) setDevice(devices[1].ariaPressed==='true')});
 modal.onclose=()=>{if(!modal.open) frame.removeAttribute('src')};
-works.forEach(([dir,title,category],i)=>{
+works.forEach(([dir,title,category,plan])=>{
   const card=document.createElement('article');
   const src='./'+dir+'/index.html';
-  card.dataset.plan=i<3?1:2;
-  card.innerHTML='<div class="cover"></div><small>'+(i<3?'Стандарт · 8 000 ₽':'Бизнес · 16 000 ₽')+'</small><p>'+category+'</p><h3>'+title+'</h3><button class="btn">Посмотреть вживую <svg><use href="#arrow"/></svg></button><a href="'+src+'" target="_blank" rel="noopener">На весь экран ↗</a>';
+  card.dataset.plan=plan;
+  const previewLabel=dir==='econom'?'Потыкать вживую':'Посмотреть вживую';
+  card.innerHTML='<div class="cover"></div><small>'+plans[plan]+'</small><p>'+category+'</p><h3>'+title+'</h3><button class="btn">'+previewLabel+' <svg><use href="#arrow"/></svg></button><a href="'+src+'" target="_blank" rel="noopener">На весь экран ↗</a>';
   const cover=card.querySelector('.cover');
   cover.style.backgroundImage='url(previews/'+dir+'.png)';
   card.querySelector('button').onclick=()=>{

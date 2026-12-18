@@ -1,0 +1,38 @@
+* { box-sizing: border-box }
+body { margin: 0; background: white; color: #202734; font: 16px/1.5 system-ui, sans-serif }
+.wrap { width: min(940px, 92%); margin: auto }
+header { border-bottom: 1px solid #d5dae2 }
+.row, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px }
+.row { padding: 16px 0 }
+strong { margin-right: auto; font-size: 24px; color: #2563EB }
+.row a { font-weight: 600; text-decoration: none }
+section { padding-top: 38px }
+h1, h2 { margin: 0 0 16px; line-height: 1.25 }
+h1 { font-size: clamp(26px, 4vw, 36px); max-width: 800px }
+h2 { font-size: 23px }
+a, button { color: #2563EB }
+.actions { margin-top: 22px }
+.call { padding: 11px 20px; background: #2563EB; color: white; text-decoration: none }
+table { width: 100%; border-collapse: collapse; text-align: left }
+th, td, blockquote, #policy { border: 1px solid #d5dae2; padding: 10px 15px }
+th { background: #f5f6f8 }
+tr > :last-child { text-align: right; white-space: nowrap }
+.note, small, .legal { font-size: 14px; color: #525c6b; font-weight: 400 }
+footer.wrap { padding: 20px 0 }
+blockquote { margin: 12px 0 }
+cite { display: block; margin-top: 6px; font-style: normal; font-weight: 600 }
+.legal { border-top: 1px solid #d5dae2; margin-top: 30px; padding-top: 16px }
+label { display: block; margin-bottom: 8px }
+input { accent-color: #2563EB }
+button { font: inherit; background: none; padding: 0; border: 0; text-decoration: underline; cursor: pointer }
+#policy { width: min(540px, 92%); padding: 22px; max-height: 85vh; overflow: auto; font-size: 16px }
+#policy::backdrop { background: #10172580 }
+@media (max-width: 640px) {
+  .row { font-size: 14px; gap: 6px 12px }
+  .row span { order: 1; width: 100% }
+  .row a { font-size: 16px }
+  section { padding-top: 26px }
+  th, td { padding: 9px 8px; font-size: 14px }
+}
+body:has(#policy:popover-open) { overflow: hidden }
+body:has(#policy:popover-open) :is(header, main, footer > :not(.legal), .legal > :not(#policy)) { interactivity: inert; pointer-events: none }
