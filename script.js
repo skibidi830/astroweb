@@ -42,8 +42,7 @@ works.forEach(([dir,title,category,plan])=>{
   const card=document.createElement('article');
   const src='./'+dir+'/index.html';
   card.dataset.plan=plan;
-  const previewLabel=dir==='econom'?'Потыкать вживую':'Посмотреть вживую';
-  card.innerHTML='<div class="cover"></div><small>'+plans[plan]+'</small><p>'+category+'</p><h3>'+title+'</h3><button class="btn">'+previewLabel+' <svg><use href="#arrow"/></svg></button><a href="'+src+'" target="_blank" rel="noopener">На весь экран ↗</a>';
+  card.innerHTML='<div class="cover"></div><small>'+plans[plan]+'</small><p>'+category+'</p><h3>'+title+'</h3><button class="btn">Посмотреть вживую <svg><use href="#arrow"/></svg></button><a href="'+src+'" target="_blank" rel="noopener">На весь экран ↗</a>';
   const cover=card.querySelector('.cover');
   cover.style.backgroundImage='url(previews/'+dir+'.png)';
   card.querySelector('button').onclick=()=>{
